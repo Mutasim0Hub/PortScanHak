@@ -28,5 +28,5 @@ It allows fast and comprehensive scanning of open ports, detects service version
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/PortScanHak.git
+git clone https://github.com/Mutasim0Hub/PortScanHak.git
 cd PortScanHak
